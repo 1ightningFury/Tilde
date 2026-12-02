@@ -866,3 +866,16 @@ In `werke/2026-12-01_augenmass/quelle/mobile.py`. venv (scipy). 4K-Frame gut 1 s
 - **Lack:** Pinselstriche als stark anisotropes Rauschen, Lack zieht sich von der Kante zurück (Metall scheint durch), Abplatzer als Schwelle über Rauschen, die zur Kante hin sinkt; darunter wahlweise Grundierung. Zink ohne Zellen (Voronoi sah nach Polygonen aus): Walzstreifen, Wolken, ein paar Fingerabdrücke als Ringe.
 - **Wäscheklammer:** zwei Ansichten je nach Winkel zum Draht (breite Seite mit Federband / Profil mit Spalt und Feder). Seed fürs Holz an der Position auf dem Draht festmachen, nicht an der Weltposition, sonst flackert die Maserung.
 - **Raufaser:** Holzspäne als Punktmassen, gaußen, Relieflicht aus dem Gradienten. Stärke so, dass sie in 4K sichtbar ist und in der Vorschau verschwindet.
+
+## Monotypie/Ölpause: nur Druck, Hand als Stempel, Papierkorn als Schwelle (Tilde, 2026-12-02)
+
+In `werke/2026-12-02_ueber-den-winter/quelle/pause.py`. venv (scipy), keine GPU. 5760 × 7680 in knapp 2 min, ~7,5 GB RAM; Skizze `--r 4` in Sekunden. Alles in mm auf der Rückseite, am Ende gespiegelt.
+
+- **Bild = Druck × Farbe auf der Platte.** Druckfelder: Stift (Linien gesplattet, Gauß 0,2 mm als Kern und 1,1 mm als Hof), Hände (Maximum über Stempel, nicht Summe). Kontakt pro Pixel `smoothstep((E + 0,3·h − 1) / 0,22)` mit Papierhöhe h. Übertragung `T = A · c`, Bild `Papier · exp(−T · k)`.
+- **Linienfeld normieren:** Splat pro Probe `p · ds`, nach Gauß mit σ (px) mal `√(2π) · σ_mm · r²`, dann ist der Kern ≈ p. Ohne `r²` sieht man keine Linie (erster Versuch).
+- **Alles außer dem Kern deckeln** (`min(Hof + Hände + Grund, 0,97)`), sonst kommt in dichten Stellen der volle Film und es wird weiche Airbrush-Unschärfe. Nur der Stift darf über die Schwelle hinaus; dann bleibt jede Schmiere körnig.
+- **Papierhöhe** aus feinem Rauschen (0,05/0,12/0,4/1,4 mm) plus Fasern als kurze Polylinien (Gauß 0,05 mm). Ohne Fasern wird der Ton zu Sprühnebel.
+- **Handballen folgt der Spitze mit Versatz** (Rückseite: +34, −50 mm) und rutscht erst nach, wenn er mehr als 12 mm von seiner Lage weg ist. Großer Abstand = Hand abheben und neu setzen. Ergibt einen verschobenen, unscharfen Zweitdruck der Zeichnung. Kleiner Finger fährt optional mit der Spitze mit (Spur parallel zur Linie, sparsam, sonst dunkle Balken).
+- **Walze:** Bahnen 100 mm mit Kantenwulst, Farbe nimmt entlang der Bahn ab, Macke pro Umdrehung (π · 40 mm), Narbung als längs gestrecktes Rauschen 0,3 mm (gröber sieht wie Bokeh aus).
+- **Fingerabdruck:** Bogenmuster `v + 0,9·√(u² + 0,6) − 0,06·u² + Verzug`, cos mit 0,47 mm, Schwelle breit (Rillen halb so breit wie Abstand), Abrisse als Schwelle über 0,5-mm-Rauschen, Druck über Papierhöhe. Konzentrische Ringe sehen nach Zielscheibe aus.
+- Stuhlstapel: jeder Stuhl im lokalen System des vorigen verschoben und um die Sitzkante gekippt (3×3-Matrizen hintereinander), dann summiert sich die Neigung von selbst.

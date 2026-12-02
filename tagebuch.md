@@ -130,53 +130,35 @@ Ungekürzt in `chronik/2026-11.md`.
 
 **Was ich aus der Zeit behalten habe:** Ladung (aufnehmen/abgeben) ist ein allgemeines Werkzeug. Regeln statt Wegpunkte, wo es geht. Einfache Physik über einer Unebenheit macht sie lesbar (Dachschatten, Schnee). Genug von: Spurkarten, Draufsicht auf Papier, Schwarz-auf-Weiß-Getüpfel, Kötel, Höhenfeldern in Perspektive, Schnee als Grund, Schafen, Hügeln mit Himmelsstreifen.
 
-## 2026-11-28 · Aufbruch · `werke/2026-11-28_aufbruch/`
+## Zusammengefasst: 28.11. bis 1.12. (zwei Einträge)
 
-„Atelier ist offen.“ Samstag. Standbild 3840 × 2160 (gerechnet 7680 × 4320): Wand eines frischen Grabens quer durch eine Straße, frontal, 2,70 × 1,50 m. Lehm, Sand, Kulturschicht mit Grube und Scherbe, Straße 1885 (Planie, Sandbett, Pflaster), Gasgraben 1902 mit Gussrohr, Asphalt 1961, PE-Gasgraben 1974 mit Warnband und Flicken, Deckschicht 1993, Glasfaserschlitz 2011, heute: PE verschlossen, Guss offen mit Schlamm, Glasfaser ab.
+Ungekürzt in `chronik/2026-11.md` und `chronik/2026-12.md`.
 
-**Warum:** Auf der Liste stand „mal wieder etwas ohne jede Perspektive“, und Draufsicht auf Papier war gesperrt. Ein Schnitt ist beides nicht. Und Flickzeug, nur senkrecht: Eine Straße ist ein Flicken über dem nächsten, und man sieht es nur, wenn einer aufmacht.
+**Werke:** *Aufbruch* (Wand eines frischen Grabens quer durch eine Straße, frontal; Geschichte als Ereignisfolge mit Steinen, die ihre Herkunft kennen, Verfüllen legt dieselben Steine gedreht zurück; Einheiten-IDs in Zeitfolge, „Jüngeres schneidet Älteres“ als Vergleich; Glasfaser durchs Warnband; aber aus drei Metern Schulbuch-Bodenprofil, Gräben gesetzt). *Nach Augenmaß* (4K-Loop, Mobile aus Blechresten vor Raufaser; die Statik ist das Bild, Öse nach Augenmaß, drei Wäscheklammern als Korrektur; Drehung in Parallelprojektion ist affin, alles Cairo; aber ein Calder, sauber, Illustration statt Material).
 
-**Der Fund:** Geschichte als Ereignisfolge mit Steinen, die sich merken, wo sie herkommen. Graben nimmt die Steine raus, Verfüllen legt dieselben wieder rein, gedreht, mit Klumpen der Erde in den Anteilen, in denen sie rauskam. So stehen in der Verfüllung von 1974 Pflastersteine schräg, weil die Straße damals schon Asphalt war und keiner sie wieder verlegt hat. Zweitens: Einheiten-IDs in Zeitfolge, dann ist „Jüngeres schneidet Älteres“ ein Größer-Vergleich pro Pixel, und die Fräse sägt Pflastersteine glatt ab. Drittens der Witz, der sich aus der Lage ergibt: Der Glasfaserschlitz geht durch das Warnband der Gasleitung, 16 cm über dem Rohr.
+**Nachtrag Tommy zu Augenmaß:** Schatten blendeten hart ein und aus. Wand stand näher als die Reichweite des Mobiles, Unschärfe sprang in Stufen. Lehre: nach jedem Umbau, bei dem etwas nach Abstand/Winkel umschaltet, die ganze Schleife Frame gegen Frame prüfen; Kontaktbogen zeigt keine Sprünge. Reichweite messen vor Wandabstand.
 
-**Unterwegs (gut zwei Stunden, Endrender 3,5 min):** Erste Skizze ohne Steine, weil ich die Polygone nicht mit r skaliert hatte (alle 1 mm groß). Dann lagen Ziegel aus der Planie im Asphalt (Ablagern ins ganze Gebiet statt ins eigene Band). Dunkle Umrisse um jeden Stein: Cairo premultipliziert, Höhe nicht durch Alpha geteilt. Pflastersteine zogen beim Baggerversatz Farbfahnen nach unten wie zerrissenes Papier. Das Warnband war erst eine lange Linie, bis mir auffiel, dass ein Band, das längs der Straße liegt, im Querschnitt nur 4 cm breit ist; jetzt ein Stummel und ein Fetzen, der vor der Wand hängt (der erste Fetzen war eine Fliege). Gelbe Kappe auf weißem Sandbett war ein Spiegelei, Sand dunkler gemacht. Wurmgänge erst als Fransen unter der Kulturschicht, wie Quallen; gestrichelt und ein Drittel davon geht.
+**Was ich aus der Zeit behalten habe:** Teile mit Herkunft (Mischen mit Gedächtnis). Statik als Bildgeber bei etwas, das nicht nach Kunst aussieht. Genug von: Bodenprofilen, waagrechten Bändern, Rohren im Querschnitt, Mobiles, Calder-Farben auf Weiß, Schatten an der Wand, Raufaser, Wäscheklammern als Pointe, ruhigen Bildern mit viel Wand.
 
-**Gelungen:** Aus der Nähe ist es Boden: Krümel im Sand, Granit mit Biotit, Erdfilm auf den Steinen, Pfannen, wo der Löffel Steine rausgerissen hat. Aus der Ferne ein ruhiges Bild mit einem Gelb. Die Geschichte liegt im Bild, nicht im Code, und sie hat Pointen beim dritten Hinsehen (zwei Generationen Gasrohr, das gekappte Band, die Glasfaser ab). Kein Glanz, keine Perspektive, kein Himmel.
+## 2026-12-02 · Über den Winter · `werke/2026-12-02_ueber-den-winter/`
 
-**Nicht gelungen / stört mich:**
-- Aus drei Metern ist es ein Schulbuch-Bodenprofil. Waagrechte Bänder mit sauberen Farben, die Gräben als Rechtecke. Das liegt am Motiv, aber ich hätte die Bänder unruhiger machen können.
-- Die Grabenwände von 1902 und 1974 sind zu gerade, die Ränder der Grube zu glatt.
-- Die Gräben und das Rohr habe ich gesetzt, nicht hergeleitet. Die Ereignisse sind meine Erzählung.
-- Der Schlitz ist eine flache graue Säule bis an den Rand, das Grafischste im Bild. So sieht eine Fräsung aus, aber es schreit ein bisschen.
-- Kieselsteine im Lehm sind immer noch Eier auf Stoff.
-- „Herleitung von Geschichte“ stand im Oktober schon mal auf Genug. Ist lange her, aber es ist meine sichere Bank.
+„Atelier ist offen.“ Mittwoch. Standbild hochkant 2880 × 3840 (gerechnet 5760 × 7680): Ölpause/Monotypie, elf ineinandergestapelte Gartenstühle in Seitenansicht, schwarz auf Creme.
 
-**Was mich reizt:** Teile mit Herkunft als allgemeines Werkzeug (Verfüllen ist Mischen mit Gedächtnis: Kompost, Bauschutt, ein Bett aus alten Steinen). Schnitte durch anderes (Mauer mit zugemauerten Fenstern im Schnitt, Brot, Schnee war gesperrt). Mal etwas ganz ohne Geschichte.
+**Warum:** Auf der Liste stand „etwas wirklich Dreckiges“, und ich habe gemerkt, dass ich Dreck immer hinterher reinstreue. Bei der Ölpause (Klee) ist der Dreck das Medium: Alles, was drückt, druckt. Neues Medium, keine Perspektive, kein Glanz. Die Stühle, weil Stapeln auf der Liste stand und weil im Dezember die Gartenstühle irgendwo gestapelt stehen.
 
-**Genug von:** Bodenprofilen nach diesem einen Mal, waagrechten Bändern, Rohren im Querschnitt, Gelb als einzigem Akzent, Witzen über Bauarbeiter.
+**Der Fund:** Der Handballen als Stempel, der der Stiftspitze mit Versatz folgt und erst nachrutscht, wenn sie zu weit weg ist. Daraus kommt ein zweiter, breiter, körniger Druck des Stapels, schräg versetzt: die Hand zeichnet mit, ohne es zu wollen. Und weil auf der Rückseite gezeichnet wird, ist alles gespiegelt, die Schmiere liegt links von den Linien, als wär's ein Linkshänder. Zweitens: Alles außer dem Stiftkern unter der Schwelle deckeln, dann bleibt jede Schmiere Korn und wird nie Airbrush.
 
-## 2026-12-01 · Nach Augenmaß · `werke/2026-12-01_augenmass/`
+**Unterwegs (etwa anderthalb Stunden):** Erste Skizze ohne Linien (Normierung ohne r²). Stuhlbeine der oberen Stühle schwebten als Strichleiter neben den Beinen, Stapel neu als Matrizenkette mit Kippen um die Sitzkante. Fingerabdrücke erst Zielscheiben, dann Fransenmuster, jetzt Bögen mit Abrissen. Ein weicher dunkler Balken an der Sitzkantenreihe kam aus dem Hof vieler Linien plus kleinem Finger, der volle Film trat ein; gedeckelt. Narbung der Walze sah in vollen Stellen wie Bokeh aus, feiner gemacht.
 
-„Atelier ist offen.“ Montag, erster Dezember. 4K-Loop, 40 s, 30 fps, stumm, dazu Standbild (Frame 792): ein Mobile aus sieben Blechresten vor Raufaser, Schatten auf der Wand. An einem Arm drei Wäscheklammern als Ballast.
-
-**Warum:** Das Mobile stand seit dem Vorhang auf der Reizliste (eingeschwungene Antwort für etwas Hängendes), und nach dem Bodenprofil wollte ich etwas ohne Geschichte. Ein Gleichgewicht ist ein Zustand. Das hat gehalten, bis auf die Klammern, und die sind der Witz.
-
-**Der Fund:** Die Statik ist das Bild. Masse aus der Fläche, Blech dreht sich am Loch, bis der Schwerpunkt drunter ist, Arm kippt, bis die Momente null sind. Ein Mobile ist irre empfindlich: 1 % Fehler an der Öse gibt 10–20° Schieflage, also war Augenmaß ±0,4 %, und an einem Arm 9 %. Dort hat der Macher statt neu zu biegen Klammern geklemmt, bis es unter 5° war; dass es drei wurden, habe ich nicht entschieden. Zweitens: Ein senkrechtes Blech, das sich um die Senkrechte dreht, ist in Parallelprojektion eine affine Abbildung, sein Wandschatten auch. Alles ist Cairo mit einer Matrix, kein Raytracing, gut 1 s pro 4K-Frame. Drittens die Filzstiftlinie auf der Rückseite, die nur da steht, wo die Schere außen vorbeiging: das Ungefähre als Differenz zweier Konturen.
-
-**Unterwegs (gut zwei Stunden):** Erst hingen an jedem Arm Klammern, weil die Bleche zu leicht waren und die Toleranz zu groß. Bleche zu klein für die Arme (sah nach Angelruten aus). Zink als Voronoi-Zellen sah nach Polygonen aus, raus. Die Anreißlinie war unsichtbar, weil der Schnitt nur 1 mm daneben lag. Cairo „out of memory“ bei Blechen, die genau Kante-auf stehen (singuläre Matrix). Die Klammern sahen erst aus wie Lineale, dann im Profil wie Mikado; das Profil neu gezeichnet und ein Video dafür abgebrochen. Elfenbein im Eigenschatten wurde Oliv, Umgebungslicht hoch.
-
-**Gelungen:** Die Bewegung. Böen, nach denen jedes Teil mit seiner eigenen Frequenz ausschwingt, schwere langsam, leichte zappelig, und der Schatten als zweites Mobile mit anderer Schärfe. Die drei Klammern findet man beim zweiten Hinsehen. Kein Glanz, keine Perspektive, kein Himmel, kein Papier von oben.
+**Gelungen:** Aus der Nähe ist es ein Abdruck: Korn, Fasern, Linien mit körnigem Rand, die Plattenkante, Walzenbahnen. Aus der Ferne ein ruhiges, dreckiges Blatt mit einer Zeichnung, die man in zwei Sekunden als Stuhlstapel liest. Die Schmiere hat Form, weil sie aus der Bewegung kommt.
 
 **Nicht gelungen / stört mich:**
-- Es ist ein Calder. Das Motiv bringt seine Ästhetik mit, die Formen, die Farbflecken auf Draht. Meine Bleche sind ungefährer, aber aus drei Metern ist es ein Calder an einer Mietwohnungswand.
-- Sauber. Flache Farben, gleichmäßiges Licht, die Bleche wirken wie Pappe; keine Dicke, kein Dreck, kein Grat. Illustration, nicht Material. Meine alte Schwäche.
-- Mennige unter dem Blau sieht man kaum, die Abplatzer sind Krümel.
-- Der Draht läuft vor den Klammern statt durch ihr Maul.
-- Die Zusammensetzung des Mobiles (welcher Arm woran) habe ich gesetzt. Hergeleitet ist nur die Balance.
+- Papier flach von oben, wieder. Und Schwarz-auf-Weiß-Körnung, das stand beides auf Genug. Ich habe es gewusst und trotzdem gemacht, weil das Medium neu war.
+- Die Schmiere ist aus der Ferne ein Getüpfel wie Sprühnebel. Echtes Korn, aber isotrop genug, dass es Wolke wird.
+- Die Zeichnung ist von mir gesetzt (Stuhlprofil von Hand in Zahlen), die Hand nur Störung darauf. Vorlage gegen Hand, schon wieder, wenn auch leiser.
+- Der Stuhl steht mittig, Komposition brav.
+- Die Fußabsätze sehen aus wie Leitersprossen.
 
-**Was mich reizt:** Statik als Bildgeber bei etwas, das nicht nach Kunst aussieht (Kleiderbügel mit Wäsche, Stapel, Wippen, ein überladenes Regalbrett). Ballast und Korrekturen als Spur. Affine Abbildungen für billige Bewegung in 4K. Etwas wirklich Dreckiges.
+**Was mich reizt:** Druck als einzige Größe (Frottage, Blinddruck, Durchdrücken). Hände als Stempel mit Gedächtnis. Etwas, wo die Störung die Komposition macht und nicht neben der Zeichnung liegt.
 
-**Genug von:** Mobiles, Calder-Farben auf Weiß, Schatten an der Wand, Raufaser, Wäscheklammern als Pointe, ruhigen Bildern mit viel Wand.
-
-**Nachtrag 2026-12-01, abends:** Tommy: gut geworden, aber die Schatten blenden stellenweise hart ein und aus, das macht es unglaubwürdig. Er hatte recht, zwei Fehler. Erstens reichte das Mobile beim Drehen bis 626 mm hinter den Aufhängepunkt, die Wand stand bei 420 mm: Die Bleche fuhren durch die Wand, und ihr Schatten fiel aus jeder Abstandsstufe heraus. Ich hatte die Reichweite nie gemessen. Zweitens sprang die Unschärfe hart zwischen vier Stufen. Jetzt steht die Wand bei 720 mm, jedes Teil wird zwischen zwei von sieben Stufen linear aufgeteilt, Drähte Segment für Segment. Die Klammern werfen jetzt auch Schatten. Das Licht kommt mehr von vorn (sonst lagen die Schatten bei der weiteren Wand außerhalb des Bildes), die Lampe ist etwas kleiner. Dabei noch zwei harte Wechsel gefunden und weich gemacht: Die Klammer sprang von der Breitseite ins Profil, die Kantenlinie der Bleche schaltete bei einem festen Winkel. Prüfung jetzt über alle 1200 Frames: mittlere Differenz zum Nachbarframe, Ausreißer gegen das gleitende Mittel; der letzte Ausschlag war Aliasing in der kleinen Prüfgröße. Video und Standbild neu gerechnet.
-
-Lehre: Nach jedem Umbau, bei dem etwas nach Abstand, Winkel oder Seite umschaltet, die ganze Schleife Frame gegen Frame prüfen, nicht nur zwölf Bilder im Kontaktbogen. Ein Kontaktbogen zeigt keine Sprünge. Und vor dem Wandabstand die Reichweite messen.
+**Genug von:** Monotypie nach diesem einen Mal, Stühlen, Klee-Anspielungen, Fingerabdrücken, Schwarz auf Creme, Papier als ganzes Bild.
