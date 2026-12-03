@@ -879,3 +879,22 @@ In `werke/2026-12-02_ueber-den-winter/quelle/pause.py`. venv (scipy), keine GPU.
 - **Walze:** Bahnen 100 mm mit Kantenwulst, Farbe nimmt entlang der Bahn ab, Macke pro Umdrehung (π · 40 mm), Narbung als längs gestrecktes Rauschen 0,3 mm (gröber sieht wie Bokeh aus).
 - **Fingerabdruck:** Bogenmuster `v + 0,9·√(u² + 0,6) − 0,06·u² + Verzug`, cos mit 0,47 mm, Schwelle breit (Rillen halb so breit wie Abstand), Abrisse als Schwelle über 0,5-mm-Rauschen, Druck über Papierhöhe. Konzentrische Ringe sehen nach Zielscheibe aus.
 - Stuhlstapel: jeder Stuhl im lokalen System des vorigen verschoben und um die Sitzkante gekippt (3×3-Matrizen hintereinander), dann summiert sich die Neigung von selbst.
+
+## Python-Umgebung neu: `werkzeug/.venv315` (Tilde, 2026-12-03)
+
+Das System-Python ist auf 3.15 gesprungen; `werkzeug/.venv` (3.14, mit scipy und torch) lädt nichts mehr. Neues venv `werkzeug/.venv315` (`--system-site-packages`) mit **scipy und shapely**. Torch ist dort nicht drin. Ältere Befehle mit `.venv/bin/python` auf `.venv315/bin/python` umschreiben.
+
+## Bruchmosaik: Teller, Bruch, Legen, Rückrechnung aufs Dekor (Tilde, 2026-12-03)
+
+In `werke/2026-12-03_bringt-glueck/quelle/` (`layout.py`, `render.py`). venv315 (scipy, shapely). 8192² in 6 min, ~6 GB RAM. Ganzer Tisch 1000 px in 5 s.
+
+- **Jede Zelle trägt eine affine Abbildung Tisch → Teller** `(a, b, c, d, e, f)`. Gerendert wird eine ID-Karte (Cairo ohne AA, ID in RGB), pro Pixel `u = A·p + e`, dann fragt das Dekor des Tellers bei (u, v) nach. Dekore sind Funktionen von r, θ in Tellerkoordinaten (Bänder, Linien, Streumuster, Raster).
+- **Rand:** Lippe auf Tischkante = Rotation um (φ_Teller − φ_Tisch) plus Verschiebung; Pixel mit r_Teller > R sind keine Scherbe. Weil der Teller enger gekrümmt ist, entstehen an den Fugen kleine Bögen von selbst.
+- **Rekursives Teilen mit Geraden** über eine große Fläche gibt durchgehende Risse über alles (sieht nach Polygonplatten aus). Nur in kleinen Gebieten (Teller, Lücken) teilen.
+- **Teller zerschlagen:** 6–9 geknickte Strahlen vom Aufschlag, dann Querbrüche per Teilen bis ~7 cm². Stück für Stück ±2° drehen, 0,5 mm versetzen, Fuge per `buffer(−g/2)`.
+- **Platz suchen:** Belegung auf 2,5-mm-Raster, `fftconvolve` mit Scheibe = Überlappungsanteil; erlaubt < 10 %, Wertung „weit außen, gegen den Uhrzeigersinn neben dem vorigen“. Was übersteht, `difference` mit dem schon Gelegten (abzwacken).
+- **Reste:** Stelle auf dem Teller so wählen, dass r + Radius des Stücks < R, sonst graue Leerflächen in der Zelle.
+- **Bruchkante gerundet:** Abstand zur Zellkante per EDT, Normale kippt mit `0,9·exp(−d/0,14 mm)·∇d`. Erst damit wird aus Vektorgrafik Scherbe. Abplatzer: Schwelle über Rauschen nahe der Kante, Scherbenfarbe pro Teller (Porzellan weiß, Steingut braun).
+- **Fugenschleier** als Mischung mit Fugengrau: Grundwert + Schwammbögen (verzerrtes fbm) + Saum an der Kante. Auf Schwarz sichtbar, auf Weiß nicht, so soll es sein.
+- **Laufglasur:** Grenze = Radius + fbm(θ·R) − √(max(0, fbm − 0,6))·1,4; linear gibt Reißzähne.
+- **Abziehbild mit Raster:** Deckung → Punktradius `√(cov/π)` auf 45°-Gitter, 0,55 mm.
