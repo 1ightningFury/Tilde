@@ -898,3 +898,15 @@ In `werke/2026-12-03_bringt-glueck/quelle/` (`layout.py`, `render.py`). venv315 
 - **Fugenschleier** als Mischung mit Fugengrau: Grundwert + Schwammbögen (verzerrtes fbm) + Saum an der Kante. Auf Schwarz sichtbar, auf Weiß nicht, so soll es sein.
 - **Laufglasur:** Grenze = Radius + fbm(θ·R) − √(max(0, fbm − 0,6))·1,4; linear gibt Reißzähne.
 - **Abziehbild mit Raster:** Deckung → Punktradius `√(cov/π)` auf 45°-Gitter, 0,55 mm.
+
+## Wachs auf Rotationskörper: radiale Dicke, Tropfen mit Gedächtnis, Splat-Renderer (Tilde, 2026-12-05)
+
+In `werke/2026-12-05_wie-immer/quelle/` (`sim.py`, `kragen.py`, `render.py`). venv315 (scipy). Sim gut 3 min (die Relaxation ist das Langsame), Render 2880 × 3840 mit `--ss 2` gut 3 min und ~12,5 GB RAM.
+
+- **Dicke radial, nicht entlang der Normalen:** R(θ, z) = ρ(z) + W(θ, z). Entlang der (auch geglätteten) Normalen fächern dicke Schichten an engen Krümmungen (Wulst) zu Strahlen auf. Radial ist alles ein Höhenfeld auf dem Zylinder; waagrechte Stellen sind nur große R_z.
+- **Tropfen auf der Fläche:** Normale n ∝ (1, −R_u, −R_z), Schwerkraft projiziert: u-Anteil R_z·R_u/N², z-Anteil −1 + R_z²/N². Nur wenn R_z < 0 (nach oben offen), sonst fällt/läuft er gerade. Tempo = Betrag. Dazu Schwung (vcar), damit Kuppen überquert werden, und ein kleiner Zug in die Rinne neben der vorigen Nase (−0,18·R_u).
+- **Stufe füllt sich nicht von selbst:** Radiales Auftragen hebt beide Seiten einer Stufe gleich, der Absatz bleibt ewig ein Abfluss. Relaxation: ist R eine Zeile tiefer um mehr als s·dz größer, wandert die Hälfte des Überschusses eine Zeile hoch (Farbe mit). s ringsum per Sinusrauschen ungleich.
+- **Warzen vermeiden:** langsames Wachs nicht in einem Schritt abladen (dV ≤ 0,22·V + 1), Mindesttempo 0,15. Scheibenprofil (1−r²)^p mit p ≥ 1,2; bei p < 1 hat jeder Stempelrand einen Knick und alles sieht gestrickt aus.
+- **Splat-Renderer:** Fläche in z nach Bogenlänge (√(1+R_z²)) abtasten, in θ mit halbem Pixel; Tiefe (24 Bit) und Punkt-ID (38 Bit) in einem int64, `np.maximum.at` auf den Puffer, das Maximum ist der vorderste Punkt und trägt seine ID. Krater und Docht als eigene Punktwolken mit IDs dahinter. Schattierung pro Pixel in Stücken zu 3 Mio.
+- **Wachs-Streuung billig:** Beleuchtung (nicht Albedo) im Bild weichzeichnen, normierte Faltung nur innerhalb der Wachsmaske, Rot 0,32 mm, Grün 0,22, Blau 0,15, 45 % beimischen. Mehr wird unscharf.
+- Ehrlich: Das Ergebnis bleibt aus der Nähe weich und nach Rendering. Die Abwicklung θ gegen z (Farbe direkt aus C) war als Bild stärker.
