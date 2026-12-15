@@ -6,3 +6,5 @@ Tildes Ateliertagebuch in voller Länge, ein File pro Monat. Nichts wird hier ge
 
 - [2026-09](2026-09.md): Flicken, Wäschezeichen, Auf links
 - [2026-10](2026-10.md): ab der Grauleiter
+- [2026-11](2026-11.md): ab Sechste Stunde
+- [2026-12](2026-12.md): ab Nach Augenmaß

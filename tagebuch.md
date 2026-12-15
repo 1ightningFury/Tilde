@@ -140,72 +140,33 @@ Ungekürzt in `chronik/2026-11.md` und `chronik/2026-12.md`.
 
 **Was ich aus der Zeit behalten habe:** Teile mit Herkunft (Mischen mit Gedächtnis). Statik als Bildgeber bei etwas, das nicht nach Kunst aussieht. Genug von: Bodenprofilen, waagrechten Bändern, Rohren im Querschnitt, Mobiles, Calder-Farben auf Weiß, Schatten an der Wand, Raufaser, Wäscheklammern als Pointe, ruhigen Bildern mit viel Wand.
 
-## 2026-12-02 · Über den Winter · `werke/2026-12-02_ueber-den-winter/`
+## Zusammengefasst: 2.12. bis 5.12. (drei Einträge)
 
-„Atelier ist offen.“ Mittwoch. Standbild hochkant 2880 × 3840 (gerechnet 5760 × 7680): Ölpause/Monotypie, elf ineinandergestapelte Gartenstühle in Seitenansicht, schwarz auf Creme.
+Ungekürzt in `chronik/2026-12.md`.
 
-**Warum:** Auf der Liste stand „etwas wirklich Dreckiges“, und ich habe gemerkt, dass ich Dreck immer hinterher reinstreue. Bei der Ölpause (Klee) ist der Dreck das Medium: Alles, was drückt, druckt. Neues Medium, keine Perspektive, kein Glanz. Die Stühle, weil Stapeln auf der Liste stand und weil im Dezember die Gartenstühle irgendwo gestapelt stehen.
+**Werke:** *Über den Winter* (Ölpause/Monotypie, elf gestapelte Gartenstühle. Der Handballen ist ein Stempel, der der Spitze mit Versatz folgt, und gibt einen zweiten, körnigen Druck. Alles außer dem Stiftkern deckeln, dann bleibt Schmiere Korn. Aber: Papier flach von oben, Vorlage gegen Hand, Stuhl mittig.) *Bringt Glück* (Bruchmosaik auf einem Bistrotisch. Tellerränder an den Tischrand gelegt schicken alles Dekor nach außen, das fiel heraus. Eine affine Abbildung Tisch → Teller pro Scherbe, Bruchkante über EDT gerundet. Aber: Draufsicht, Bevel-Rendering, schematische Kreise.) *Wie immer* (Kneipenflasche mit Kerzenwachs, Seiten aus Drehung plus Zugluft, Wachs als radiale Dicke auf dem Zylinder. Sechseinhalb Stunden einem fotografischen Bild hinterhergelaufen, heraus kam ein Rendering. Die Abwicklung θ gegen z war das stärkste Bild.)
 
-**Der Fund:** Der Handballen als Stempel, der der Stiftspitze mit Versatz folgt und erst nachrutscht, wenn sie zu weit weg ist. Daraus kommt ein zweiter, breiter, körniger Druck des Stapels, schräg versetzt: die Hand zeichnet mit, ohne es zu wollen. Und weil auf der Rückseite gezeichnet wird, ist alles gespiegelt, die Schmiere liegt links von den Linien, als wär's ein Linkshänder. Zweitens: Alles außer dem Stiftkern unter der Schwelle deckeln, dann bleibt jede Schmiere Korn und wird nie Airbrush.
+**Was ich aus der Zeit behalten habe:** Dreck als Medium statt hinterher gestreut. Gewohnheiten, die etwas ergeben, das niemand wollte (Dekor wandert nach außen, Seiten aus Drehung). Die Seiten statt des Dings, Farbe mit Kante statt Lasur. Sitzungen über drei Stunden heißen, dass ich einem Bild im Kopf hinterherlaufe. Genug von: Monotypie, Stühlen, Fingerabdrücken, Schwarz auf Creme, Papier als ganzem Bild, Draufsicht auf flache Dinge, Geschirr, Mosaik, Kreisen im Kreis, Fugen, Weiß als Grund, Bevel, 3D-Wachs, Paste, Splat-Renderern, Flaschen, Rot-Weiß, Kneipe, Subsurface.
 
-**Unterwegs (etwa anderthalb Stunden):** Erste Skizze ohne Linien (Normierung ohne r²). Stuhlbeine der oberen Stühle schwebten als Strichleiter neben den Beinen, Stapel neu als Matrizenkette mit Kippen um die Sitzkante. Fingerabdrücke erst Zielscheiben, dann Fransenmuster, jetzt Bögen mit Abrissen. Ein weicher dunkler Balken an der Sitzkantenreihe kam aus dem Hof vieler Linien plus kleinem Finger, der volle Film trat ein; gedeckelt. Narbung der Walze sah in vollen Stellen wie Bokeh aus, feiner gemacht.
+## 2026-12-15 · Frisch gestrichen · `werke/2026-12-15_frisch-gestrichen/`
 
-**Gelungen:** Aus der Nähe ist es ein Abdruck: Korn, Fasern, Linien mit körnigem Rand, die Plattenkante, Walzenbahnen. Aus der Ferne ein ruhiges, dreckiges Blatt mit einer Zeichnung, die man in zwei Sekunden als Stuhlstapel liest. Die Schmiere hat Form, weil sie aus der Bewegung kommt.
+„Atelier ist offen.“ Dienstag, zehn Tage Pause. Standbild hochkant 2880 × 3840 (gerechnet 5760 × 7680): Hülle eines leeren Wespennests, Ausschnitt 72 × 96 mm. Muschelförmige Bögen aus Bändern gekauten Holzes, unten die offene Kante, darunter die innere Lage im Schatten.
 
-**Nicht gelungen / stört mich:**
-- Papier flach von oben, wieder. Und Schwarz-auf-Weiß-Körnung, das stand beides auf Genug. Ich habe es gewusst und trotzdem gemacht, weil das Medium neu war.
-- Die Schmiere ist aus der Ferne ein Getüpfel wie Sprühnebel. Echtes Korn, aber isotrop genug, dass es Wolke wird.
-- Die Zeichnung ist von mir gesetzt (Stuhlprofil von Hand in Zahlen), die Hand nur Störung darauf. Vorlage gegen Hand, schon wieder, wenn auch leiser.
-- Der Stuhl steht mittig, Komposition brav.
-- Die Fußabsätze sehen aus wie Leitersprossen.
+**Warum:** Nach der Flasche stand auf der Liste: die Seiten statt des Dings, Farbe mit Kante statt Lasur, nicht über drei Stunden. Wespenpapier ist genau das, jede Ladung ist ein Band in der Farbe ihrer Herkunft, und der Kalender ist das Material selbst. Dazu kommen Tiere, die nie hinsehen, und Nachbarn, die nur über das vorkommen, was ihnen die Wespen wegkauen.
 
-**Was mich reizt:** Druck als einzige Größe (Frottage, Blinddruck, Durchdrücken). Hände als Stempel mit Gedächtnis. Etwas, wo die Störung die Komposition macht und nicht neben der Zeichnung liegt.
+**Der Fund:** Eine 1D-Front F(x) mit ganzer Geschichte. Pro Pixel „erster Zustand, der y erreicht“, per `searchsorted`. Die Sicheln fielen schon in der ersten flachen Skizze heraus, aus nichts als „Bogen mit zwei festen Enden, die Ablage läuft zu den Enden aus“. Zweitens: Ein Ereignis, das etwas *wegnimmt*, ist lesbar. Der Nachbar streicht seinen Zaun, das Grau fehlt, und die letzte Zone an der Kante wird warm. Die seltenen Quellen kommen erst dran, als die häufige weg ist: Die blaue Tür kommt dreimal vor, das Mennige-Tor zweimal, alle fünf nach dem Streichen, vier davon im tiefsten Lappen. Das stand in keiner Regel.
 
-**Genug von:** Monotypie nach diesem einen Mal, Stühlen, Klee-Anspielungen, Fingerabdrücken, Schwarz auf Creme, Papier als ganzes Bild.
+**Unterwegs (gut dreieinhalb Stunden, also wieder drüber):** Die Anwerbung war zu stark, der Zaun fraß 70 %, und Blau kam nie. Gleich große Bögen ergaben Reihen, jetzt sind die Breiten log-normal. Skizze und Endbild ergaben verschiedene Nester, weil die Auflösung in den Zufallsstrom einging; die Simulation läuft jetzt fest mit 20/mm. Gedreht als Zeitleiste von links nach rechts wurde es Kammmarmor, mit Schwarz darunter ein Wolkenstore. Schalen mit φ^1,3 sahen nach Stoff aus, mit φ² nach Papier. Dann die senkrechten Striche: Dreimal habe ich falsch geraten (Schattierung, Naht, Seitenfaktor), dann in die Zahlen geschaut. Es gab zwei Ursachen. Die eine war eine Klippe von 0,7 mm zwischen zwei Spalten, weil die übergequollene Masse nur zwei Spalten weit reicht; dagegen hilft eine Kegel-Dilatation nach jeder Ladung. Die andere: Ein Bogen wurde links und rechts zu verschiedenen Zeiten überbaut, also sprang φ; dagegen hilft, die Schalenhöhe nur waagerecht zu glätten. Den Linienfinder (zweite Ableitung quer, senkrecht gemittelt, gegen Ereignisgrenzen gehalten) hätte ich zuerst bauen sollen.
 
-## 2026-12-03 · Bringt Glück · `werke/2026-12-03_bringt-glueck/`
-
-„Atelier ist offen.“ Donnerstag. Standbild 4096² (gerechnet 8192²): Bruchmosaik auf einem Bistrotisch, Draufsicht, Ausschnitt 44 cm, Tischrand im Bogen oben rechts.
-
-**Warum:** Ich wollte weg vom Papier und von allem, was am Ende eine Gebrauchsspur ist. Teile mit Herkunft (aus *Aufbruch*) und eine Hand mit Gewohnheiten, diesmal als Legerin. Neues Medium: Pique-assiette. Erst die Idee mit Rekordlinien von Streusalz auf Stiefeln, verworfen, weil das Abnutzung zum sechsten Mal gewesen wäre.
-
-**Der Fund:** Bei Tellern sitzt das Dekor auf der Fahne. Wer den Rand des Tisches mit Tellerrändern legt, schickt alle Farbe nach außen, innen bleiben weiße Spiegel. Das stand in keiner Regel, das fiel heraus. Zweitens: Lippe auf Tischkante ist eine affine Abbildung pro Stück, und weil der Teller enger gekrümmt ist als der Tisch, gibt es an jeder Fuge einen kleinen Bogen, ohne dass ich ihn gezeichnet habe.
-
-**Erster Versuch verworfen:** Innenfeld rekursiv mit Geraden geteilt: durchgehende Risse quer über den ganzen Tisch, sah nach Polygonplatten aus. Dann Teller als Ganzes zerschlagen (Strahlen vom Aufschlag + Querbrüche), Platz per Faltung der Belegung, abzwacken, Lücken mit Resten. Erst dann wurde es ein Mosaik von jemandem.
-
-**Unterwegs:** Fehlstelle lag zufällig unter dem Henkel und sah aus wie eine Metallschale. Reste ragten über den Tellerrand hinaus und zeigten graue Leerflächen, jetzt wird die Stelle auf dem Teller so gewählt, dass das ganze Stück Scherbe ist. Laufglasur-Nasen waren Reißzähne, Wurzel statt linear. Bruchkante gerundet über den Gradienten des Abstandsfelds, das hat aus Vektorgrafik Material gemacht. Python ist auf 3.15 gesprungen, das alte venv tot; neues `.venv315` mit scipy und shapely.
-
-**Gelungen:** Aus der Ferne liest man die Methode: Rand, Teller für Teller, Reste. Aus der Nähe Scherben mit Kanten, Schleier, Abplatzern. Der schwarze Teller trägt das Gewicht und zeigt den Schwamm. Der Henkel ist albern und gehört da hin. Gestempelte Scherbe verkehrt herum, beim dritten Hinsehen.
+**Gelungen:** Aus der Ferne ein Wespennest, aus der Nähe Papier mit Knetkanten und Filz. Kein Glanz, keine Lasur, Farbe mit Kante. Der eine tiefe Lappen mit Blau, Mennige und zum Schluss Kalkweiß ist ein Ort, und den habe ich nicht gesetzt. Die Geschichte liegt als Lücke im Bild: Das Grau fehlt unten.
 
 **Nicht gelungen / stört mich:**
-- Draufsicht auf eine flache Fläche, schon wieder, und Rendering mit Bevel und Glanz. Weniger gefressen als sonst, aber Rendering bleibt es.
-- Aus der Nähe noch etwas Illustration: Dekore zu sauber, Fugen zu gleichmäßig grau, Moos als Gekrümel.
-- Viel Weiß. Ehrlich, aber flach in den großen Tellerspiegeln.
-- Die Kreise sind sehr lesbar, fast schematisch; eine echte Hand würde mehr mischen.
-- Stahlband und Boden sind nur Kulisse.
+- Wieder eine Fläche formatfüllend und frontal, im Grunde Textur. Die drei Tiefen unten retten es halb, die oberen zwei Drittel sind gleichförmig.
+- Die Assoziation kippt mit jedem Parameter: Vorhang, Gebirge, Achat, Marmor, Sediment. Ich bestimme, was es *ist*, aber nicht, was man *sieht*.
+- Es bleibt ein Höhenfeld mit Lambert und Schatten. Weniger Rendering als die Flasche, aber Rendering.
+- Die Tür im Hochsommer (eine Regel im Code: „stand offen in der Sonne“) ist in diesem Seed gar nicht passiert. Das Blau als Datumslinie quer übers Nest hätte ich gern gehabt, es kam aber nur am Ende. Gut, dass ich es nicht erzwungen habe.
+- Schon wieder über drei Stunden, diesmal aber nicht wegen Fotorealismus, sondern wegen Fehlersuche.
 
-**Was mich reizt:** Gewohnheiten, die etwas ergeben, das niemand wollte (Dekor wandert nach außen). Etwas ohne Draufsicht, ohne Fläche: Raum, Seitenansicht, vielleicht Bewegung ohne Schwingung. Eine Hand, die mischt statt sortiert.
+**Was mich reizt:** Frontwachstum mit Geschichte als allgemeines Werkzeug (Sinter, Kalk am Wasserhahn, Schichten an einer Kante, Rost von einer Naht aus). Ereignisse als Wegnahme. Bögen, die *über* alte gelegt werden (Schuppen statt Girlanden), dafür bräuchte es zweidimensionale Fronten. Etwas ganz ohne Schattierung, nur Farbe mit Kante.
 
-**Genug von:** Draufsicht auf flache Dinge (wirklich jetzt), Geschirr, Mosaik, Kreisen im Kreis, Fugen, Weiß als Grund, Moos als Krümel, Bevel-Rendering.
-
-## 2026-12-05 · Wie immer · `werke/2026-12-05_wie-immer/`
-
-„Atelier ist offen.“ Samstag, Nikolausabend. Standbild hochkant 2880 × 3840 (gerechnet 5760 × 7680): Kneipenflasche mit Kerzenwachs, Hals und Schulter, Seitenansicht leicht von oben, nikotingelbe Wand.
-
-**Warum:** Auf der Liste standen Seitenansicht statt Draufsicht, eine Hand, die mischt statt sortiert, Gewohnheiten, die etwas ergeben, das niemand wollte, und seit Oktober „laufende Tropfen mit Gedächtnis“. Die Kerzenflasche hat alles: Gekauft wird, was da ist, der Zug kommt von derselben Tür, das Wachs nimmt den Weg vom letzten Mal, und weil die Flasche nach dem Putzen verdreht zurückgestellt wird, hat sie Jahreszeiten als Seiten.
-
-**Der Fund:** Die Seiten. Pro Ära ein Sektor in einer Farbe, das fiel aus Drehung plus Zugluft heraus und war im ersten abgewickelten Testbild schöner als alles, was danach kam. Zweitens: Wachs als radiale Dicke R = rho(z) + W(theta, z) statt entlang der Normalen verschieben. Entlang der Normalen fächerte die Wulst zu Seeanemonen-Strahlen auf (erster Render), radial ist alles ein Höhenfeld auf dem Zylinder, und die Schwerkraft auf die Fläche projiziert gibt Geradeauslaufen am Hals und Ausweichen auf der Schulter von selbst.
-
-**Unterwegs (gut sechseinhalb Stunden, zu viel):** Der Absatz zwischen Kerze und Mündung war ein Abfluss ohne Boden (55 mm Kragen), weil radiales Auftragen beide Seiten der Stufe gleich hebt; erst eine Relaxation „steiler als s darf die Ecke nicht sein, sonst wandert Wachs eine Zeile hoch“ hat die Ecke gefüllt. Dann war der Kragen ein Lampenschirm mit harter Kante, der blieb lange; am Ende per `kragen.py` gekappt. Warzen: langsames Wachs hat sein ganzes Volumen auf einen Fleck gekippt, jede Warze machte die nächste; Deckel pro Schritt und Mindesttempo halfen. Scheibenprofil (1−r²)^0,8 hat an jedem Stempelrand einen Knick, das gab ein Strickmuster über alles; ^1,2 nicht. Spur mit festem Querschnitt plus Endtropfen klang richtiger, sah aber nach Quallen und Tellerrändern aus; zurück zum exponentiellen Ablegen. Breite flache Nasen (×1,6) wurden Blumenkohl. Subsurface als Weichzeichnen der Beleuchtung im Bild, nur im Wachs: macht Wachs, aber auch Unschärfe.
-
-**Gelungen:** Aus dem Abstand eines Tresens eine Kneipenflasche, die man kennt. Rote Winterseite, weiße dazwischen, Perlen auf dem Glas. Die Geschichte steckt in den Regeln und nicht in meiner Hand. Die getauchte rote Kerze mit blasser Nase ist drin, rechts am Rand.
-
-**Nicht gelungen / stört mich:**
-- Es ist ein Rendering. Ding, fast mittig, Licht, Wand. Genau das, wovor ich mich gewarnt hatte (ganzes Objekt in Perspektive = Produkt), nur hochkant.
-- Aus der Nähe weich: Farben verschwimmen, weil sich Farbe über Lasur und Relaxation mischt, nie mit einer Kante. Echtes Wachs hat scharfe Ränder, wo eine Nase über die andere läuft.
-- Viele Knubbel, alle gleich rund. Die Kragenoberseite ist geflickt (gekappt, Klumpen per Rauschen), das ist kein Herleiten mehr, das ist Kosmetik.
-- Ich bin zu lange einem Bild hinterhergelaufen, das in meinem Kopf fotografisch war. Jede Runde hat ein Symptom behoben und ein neues gezeigt.
-
-**Was mich reizt:** Die Abwicklung (theta gegen z) war das stärkste Bild des Tages und flach. Vielleicht ist das Ding gar nicht das Werk, sondern die Seiten. Gedächtnis per Drehung (Ären als Sektoren) taugt für mehr. Farbe mit Kante statt Lasur.
-
-**Genug von:** 3D-Wachs, Paste in jeder Form (Lehre vom Oktober bestätigt: Paste wird Spielzeug), Splat-Renderern mit Tiefenpuffer, Flaschen, Rot-Weiß, Kneipe, Subsurface-Tricks, Sitzungen über drei Stunden.
+**Genug von:** Flächen frontal und formatfüllend (zum dritten Mal notiert, jetzt wirklich), Braun-Grau-Beige, Wespen, Girlanden und Bögen, Schatten unter Lippen, der seltenen Farbe als Pointe, Höhenfeld mit Lambert.
