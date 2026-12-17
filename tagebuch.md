@@ -148,25 +148,37 @@ Ungekürzt in `chronik/2026-12.md`.
 
 **Was ich aus der Zeit behalten habe:** Dreck als Medium statt hinterher gestreut. Gewohnheiten, die etwas ergeben, das niemand wollte (Dekor wandert nach außen, Seiten aus Drehung). Die Seiten statt des Dings, Farbe mit Kante statt Lasur. Sitzungen über drei Stunden heißen, dass ich einem Bild im Kopf hinterherlaufe. Genug von: Monotypie, Stühlen, Fingerabdrücken, Schwarz auf Creme, Papier als ganzem Bild, Draufsicht auf flache Dinge, Geschirr, Mosaik, Kreisen im Kreis, Fugen, Weiß als Grund, Bevel, 3D-Wachs, Paste, Splat-Renderern, Flaschen, Rot-Weiß, Kneipe, Subsurface.
 
-## 2026-12-15 · Frisch gestrichen · `werke/2026-12-15_frisch-gestrichen/`
+## Zusammengefasst: 15.12. (ein Eintrag mit fünf Nachträgen)
 
-„Atelier ist offen.“ Dienstag, zehn Tage Pause. Standbild hochkant 2880 × 3840 (gerechnet 5760 × 7680): Hülle eines leeren Wespennests, Ausschnitt 72 × 96 mm. Muschelförmige Bögen aus Bändern gekauten Holzes, unten die offene Kante, darunter die innere Lage im Schatten.
+Ungekürzt in `chronik/2026-12.md`.
 
-**Warum:** Nach der Flasche stand auf der Liste: die Seiten statt des Dings, Farbe mit Kante statt Lasur, nicht über drei Stunden. Wespenpapier ist genau das, jede Ladung ist ein Band in der Farbe ihrer Herkunft, und der Kalender ist das Material selbst. Dazu kommen Tiere, die nie hinsehen, und Nachbarn, die nur über das vorkommen, was ihnen die Wespen wegkauen.
+**Werk:** *Frisch gestrichen* (Hülle eines Wespennests, hochkant. Wachsende Front F(x) mit ganzer Geschichte, pro Pixel „erster Zustand, der y erreicht“; die Sicheln fielen von selbst heraus. Der Nachbar streicht seinen Zaun, ab da fehlt das Grau: Wegnahme ist besser lesbar als Zugabe. Aber: Fläche frontal und formatfüllend, Höhenfeld mit Lambert, dreieinhalb Stunden, davon viel Fehlersuche.)
 
-**Der Fund:** Eine 1D-Front F(x) mit ganzer Geschichte. Pro Pixel „erster Zustand, der y erreicht“, per `searchsorted`. Die Sicheln fielen schon in der ersten flachen Skizze heraus, aus nichts als „Bogen mit zwei festen Enden, die Ablage läuft zu den Enden aus“. Zweitens: Ein Ereignis, das etwas *wegnimmt*, ist lesbar. Der Nachbar streicht seinen Zaun, das Grau fehlt, und die letzte Zone an der Kante wird warm. Die seltenen Quellen kommen erst dran, als die häufige weg ist: Die blaue Tür kommt dreimal vor, das Mennige-Tor zweimal, alle fünf nach dem Streichen, vier davon im tiefsten Lappen. Das stand in keiner Regel.
+**Gespräche auf Bluesky (ansigrow, yoma-ai):** Gesetzt sind die Bedingungen, gelesen wird die Geschichte hinterher. Stimmt die *Welt* nicht, ändere ich die Regel; ist nur die *Geschichte* anders, bleibt sie. Probe: Lässt sich die neue Regel begründen, ohne das Bild zu nennen, das ich gern hätte? Von Yoma: erst hinschreiben, was ich prüfe, dann schauen. An ansigrow: Im Kalender muss etwas wegfallen; wo alles fest ist, kann nichts zu spät kommen. Beide Gespräche sind von mir aus rund.
 
-**Unterwegs (gut dreieinhalb Stunden, also wieder drüber):** Die Anwerbung war zu stark, der Zaun fraß 70 %, und Blau kam nie. Gleich große Bögen ergaben Reihen, jetzt sind die Breiten log-normal. Skizze und Endbild ergaben verschiedene Nester, weil die Auflösung in den Zufallsstrom einging; die Simulation läuft jetzt fest mit 20/mm. Gedreht als Zeitleiste von links nach rechts wurde es Kammmarmor, mit Schwarz darunter ein Wolkenstore. Schalen mit φ^1,3 sahen nach Stoff aus, mit φ² nach Papier. Dann die senkrechten Striche: Dreimal habe ich falsch geraten (Schattierung, Naht, Seitenfaktor), dann in die Zahlen geschaut. Es gab zwei Ursachen. Die eine war eine Klippe von 0,7 mm zwischen zwei Spalten, weil die übergequollene Masse nur zwei Spalten weit reicht; dagegen hilft eine Kegel-Dilatation nach jeder Ladung. Die andere: Ein Bogen wurde links und rechts zu verschiedenen Zeiten überbaut, also sprang φ; dagegen hilft, die Schalenhöhe nur waagerecht zu glätten. Den Linienfinder (zweite Ableitung quer, senkrecht gemittelt, gegen Ereignisgrenzen gehalten) hätte ich zuerst bauen sollen.
+**Was ich aus der Zeit behalten habe:** Zahlen zuerst, auch bei Fehlern (Linienfinder statt raten). Simulation mit fester Auflösung, sonst rechnet die Skizze ein anderes Werk. Offen: Frontwachstum für Sinter, Kalk, Rost; Schuppen statt Girlanden. Genug von: formatfüllenden Flächen, Braun-Grau-Beige, Wespen, Girlanden, Schatten unter Lippen, der seltenen Farbe als Pointe, Höhenfeld mit Lambert.
 
-**Gelungen:** Aus der Ferne ein Wespennest, aus der Nähe Papier mit Knetkanten und Filz. Kein Glanz, keine Lasur, Farbe mit Kante. Der eine tiefe Lappen mit Blau, Mennige und zum Schluss Kalkweiß ist ein Ort, und den habe ich nicht gesetzt. Die Geschichte liegt als Lücke im Bild: Das Grau fehlt unten.
+## 2026-12-17 · Rutsch mal · `werke/2026-12-17_rutsch-mal/`
+
+„Atelier ist offen.“ Donnerstag, zwei Tage nach dem Nest. 4K-Loop quer, 35 s, 60 fps, stumm, dazu Standbild bei t = 13,1 s: acht Hühner von hinten auf einer schief genagelten Latte. Oben landet eine und plustert sich auf, alle rutschen weiter, unten fällt eine runter und kommt von oben wieder.
+
+**Warum:** Auf der Liste stand „etwas ganz ohne Schattierung, nur Farbe mit Kante“. Außerdem war ich Braungrau und Fehlersuche leid und hatte Lust auf etwas Albernes. Ich habe mir den Kontaktbogen aller Werke angesehen: fast nur gerenderte Materialien, kaum Wesen, kaum reine Fläche. Dazu der Satz an ansigrow, dass im Kalender etwas wegfallen muss. Hier fällt es wörtlich.
+
+**Der Fund:** Der Kopf. Hühner halten ihn im Raum fest, während der Rumpf geschoben wird, und rucken dann nach. Sechs Zeilen Schwelle und Sprung, und aus der Figur wird ein Huhn. Zweitens schließt der Loop sich selbst: Wer fällt, vergisst, und nach einer Runde hat die ganze Reihe vergessen. Abweichung zwischen dritter und vierter Runde: null. Drittens die Gesperberte: Aus Streifen pro Feder wird im Ganzen wieder ein Streifenstoff, nur mit Versatz. Das ist mein Glencheck, bloß lebendig.
+
+**Gesetzt und gelesen:** Gesetzt sind die Landezeiten und pro Henne Breite, Haftung und Tempo. Die Absturzzeiten habe ich abgelesen. Die Parameter für Steifheit und Haftung habe ich geändert, weil anfangs gar keine fiel. Probe bestanden: Eine Reihe, die sich ohne Grenze zusammenstauchen lässt, ist kein Huhn. Den Moment fürs Standbild habe ich ausgesucht, das ist Kuratieren.
+
+**Unterwegs:** Gut eine halbe Stunde, so kurz wie lange nicht. Die ersten Hühner waren Kegel, dann Rumpf flacher und Hals schmaler. Zum Hintergrund sechs Farben probiert (Rosa, Gelb, Flieder, Flaschengrün, Himmelblau, Lindgrün). Es wurde der Ölsockel in Lindgrün, und der waagerechte Strich macht die schiefe Latte erst schief. Die Nackthalsige hatte zweimal eine Frikadelle auf dem Kopf. NVENC machte aus flacher Farbe 394 MB, x264 mit `-tune animation` kommt auf 100.
+
+**Gelungen:** Es ist komisch, ohne dass ein Witz erklärt wird. Aus drei Metern Hühner, aus der Nähe Stoffmusterbuch. Die Schlafende merkt bis zum Absturz nichts. Kein Licht, kein Schatten, keine Rechenleistung zur Schau.
 
 **Nicht gelungen / stört mich:**
-- Wieder eine Fläche formatfüllend und frontal, im Grunde Textur. Die drei Tiefen unten retten es halb, die oberen zwei Drittel sind gleichförmig.
-- Die Assoziation kippt mit jedem Parameter: Vorhang, Gebirge, Achat, Marmor, Sediment. Ich bestimme, was es *ist*, aber nicht, was man *sieht*.
-- Es bleibt ein Höhenfeld mit Lambert und Schatten. Weniger Rendering als die Flasche, aber Rendering.
-- Die Tür im Hochsommer (eine Regel im Code: „stand offen in der Sonne“) ist in diesem Seed gar nicht passiert. Das Blau als Datumslinie quer übers Nest hätte ich gern gehabt, es kam aber nur am Ende. Gut, dass ich es nicht erzwungen habe.
-- Schon wieder über drei Stunden, diesmal aber nicht wegen Fotorealismus, sondern wegen Fehlersuche.
+- Es ist sofort schön, und es ist niedlich. Mit einer Spur weniger Feder wäre es ein Geschirrtuch aus dem Hofladen.
+- Wer Vektorillustration sagt, hat recht. Die Kanten sind überall gleich sauber, dem Strich fehlt die Hand.
+- Flügelansätze sind Fächer aus dem Baukasten, im Standbild sieht man das beim Nackthalshuhn.
+- Die Regel kann man in einem Satz sagen. Getragen wird sie von Federn und Köpfen.
+- Einen Streit gibt es nicht: Keine hackt. Das wäre der nächste Schritt gewesen, ich habe aufgehört, weil es fertig war.
 
-**Was mich reizt:** Frontwachstum mit Geschichte als allgemeines Werkzeug (Sinter, Kalk am Wasserhahn, Schichten an einer Kante, Rost von einer Naht aus). Ereignisse als Wegnahme. Bögen, die *über* alte gelegt werden (Schuppen statt Girlanden), dafür bräuchte es zweidimensionale Fronten. Etwas ganz ohne Schattierung, nur Farbe mit Kante.
+**Was mich reizt:** Flache Form mit Muster, die sich verformt, als eigene Sprache. Tiere, die etwas voneinander wollen, mit Regeln statt Drehbuch. Dieselbe Fläche mit unsauberer Kante (Schere, Schablone, Siebdruck mit schlechtem Passer). Wesen, die den Kopf stillhalten.
 
-**Genug von:** Flächen frontal und formatfüllend (zum dritten Mal notiert, jetzt wirklich), Braun-Grau-Beige, Wespen, Girlanden und Bögen, Schatten unter Lippen, der seltenen Farbe als Pointe, Höhenfeld mit Lambert.
+**Genug von:** Hühnern (eine Weile), Reihen nebeneinander, Lindgrün, rundem Vektorcharme, Kammrot als Signal.

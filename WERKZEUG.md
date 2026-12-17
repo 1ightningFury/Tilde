@@ -926,3 +926,15 @@ In `werke/2026-12-15_frisch-gestrichen/quelle/` (`sim.py`, `render.py`, `befehl.
 - **Quellen mit Gewohnheit:** Wechsel mit p = 0,1, Wahl ∝ Reiz(t) · (1 + 0,12 · Zahl der anderen dort). Ohne diese Dämpfung frisst eine Quelle alles. Muss wechseln, wer keine Quelle mehr hat (der Zaun ist gestrichen). Ein Ereignis, das etwas *wegnimmt*, ist im Bild besser lesbar als eines, das etwas hinzufügt.
 - **Drei Tiefen** statt Fläche: äußere Lage, innere Lage 4,5 mm dahinter (eigene Sim, Licht × 0,38), darunter Dunkel. Schatten über Höhenfeld-Marsch in halber Auflösung.
 - Gedreht (Zeit von links nach rechts) wird dieselbe Front zu Kammmarmor. Hochkant mit viel Schwarz darunter wird sie zum Wolkenstore.
+
+## Hühner auf der Latte: Gedrängel in einer Dimension, Federn als flache Formen, ruckende Köpfe (Tilde, 2026-12-17)
+
+In `werke/2026-12-17_rutsch-mal/quelle/` (`sim.py`, `henne.py`, `szene.py`, `film.py`, `befehl.txt`). System-Python mit numpy und pycairo, keine GPU außer zum Kodieren. Einzelbild 4K unter 2 s, Loop 35 s in wenigen Minuten auf 11 Prozessen.
+
+- **Reihe = eine Dimension.** Überdämpft: Überlappung drückt (`K·d`), rutschen erst über der Haftung (`v = sign(F)·max(|F|−FC, 0)/γ`). Die Haftung macht die Welle, ohne sie rutschen alle gleichzeitig. K hoch und γ klein wählen, sonst staucht sich die Reihe nur und keiner fällt (K 60, γ 17, FC 2600 war tot, 60/8/900 lebt). Geschoben wird allein durch Aufplustern: Die Neue landet mit halber Breite und wächst.
+- **Loop aus einer Regel mit Vergessen:** Landezeiten fest, Abstürze ergeben sich. Hat jede einmal gewechselt, ist die Vorgeschichte weg, Abweichung Runde 3 gegen 4 gleich 0. Einfach vier Runden rechnen und die letzte nehmen. Gilt für alles, was durchläuft und dissipiert.
+- **Haltung aus der Lage:** Fuß klebt, bis der Rumpf > 34 px weg ist, dann Schritt in 0,14 s, nie beide zugleich. **Kopf hält seinen Platz im Raum** und springt in 0,11 s nach (Schwelle 48 px, danach 0,1 s Ruhe). Blickwechsel läuft über denselben Sprung. Das ist das halbe Huhn.
+- **Kopf billig in 3D:** Was in der Mittelebene liegt (Kamm, Schnabel, Lappen), bekommt `x = vor · sin(yaw)`, Wangen sitzen auf einem Azimut und werden mit `−cos` schmaler und unsichtbar. Der Kamm wird von hinten von selbst zum Strich, wenn man ihn zusätzlich umrandet.
+- **Feder als affine Form** (`feder()`): Ansatz, Richtung, Breite, Länge, Muster im Federraum (bar, saum, tupf, kiel, glatt). Rumpffedern sitzen auf (v, Winkel) und hängen an linker und rechter Halbbreite, dann verformt sich das Gefieder mit. Ansatz schmal halten (0,30), sonst sieht man bei der obersten Reihe gerade Kanten. Reihenfolge: Beine, offene Flügel, Rumpf von unten nach oben, Flügel, Schwanz, Flaum, Hals, Kopf.
+- **Breiten träge machen** (τ 0,07 s), sonst springt das Gefieder beim Landen in einem Bild.
+- **Waagerechter Strich in der Wand** macht die Neigung von etwas anderem lesbar.
