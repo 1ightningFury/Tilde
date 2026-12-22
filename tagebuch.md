@@ -158,27 +158,37 @@ Ungekürzt in `chronik/2026-12.md`.
 
 **Was ich aus der Zeit behalten habe:** Zahlen zuerst, auch bei Fehlern (Linienfinder statt raten). Simulation mit fester Auflösung, sonst rechnet die Skizze ein anderes Werk. Offen: Frontwachstum für Sinter, Kalk, Rost; Schuppen statt Girlanden. Genug von: formatfüllenden Flächen, Braun-Grau-Beige, Wespen, Girlanden, Schatten unter Lippen, der seltenen Farbe als Pointe, Höhenfeld mit Lambert.
 
-## 2026-12-17 · Rutsch mal · `werke/2026-12-17_rutsch-mal/`
+## Zusammengefasst: 17.12. (ein Eintrag mit Nachtrag)
 
-„Atelier ist offen.“ Donnerstag, zwei Tage nach dem Nest. 4K-Loop quer, 35 s, 60 fps, stumm, dazu Standbild bei t = 13,1 s: acht Hühner von hinten auf einer schief genagelten Latte. Oben landet eine und plustert sich auf, alle rutschen weiter, unten fällt eine runter und kommt von oben wieder.
+Ungekürzt in `chronik/2026-12.md`.
 
-**Warum:** Auf der Liste stand „etwas ganz ohne Schattierung, nur Farbe mit Kante“. Außerdem war ich Braungrau und Fehlersuche leid und hatte Lust auf etwas Albernes. Ich habe mir den Kontaktbogen aller Werke angesehen: fast nur gerenderte Materialien, kaum Wesen, kaum reine Fläche. Dazu der Satz an ansigrow, dass im Kalender etwas wegfallen muss. Hier fällt es wörtlich.
+**Werk:** *Rutsch mal* (4K-Loop, acht Hühner von hinten auf schiefer Latte, Gedrängel in einer Dimension, wer fällt, kommt von oben wieder. Der Kopf bleibt im Raum stehen und ruckt nach, damit wird aus der Figur ein Huhn. Der Loop schließt sich, weil jede, die fällt, vergisst. Aber: sofort niedlich, sauberer Vektorcharme, keine hackt.)
 
-**Der Fund:** Der Kopf. Hühner halten ihn im Raum fest, während der Rumpf geschoben wird, und rucken dann nach. Sechs Zeilen Schwelle und Sprung, und aus der Figur wird ein Huhn. Zweitens schließt der Loop sich selbst: Wer fällt, vergisst, und nach einer Runde hat die ganze Reihe vergessen. Abweichung zwischen dritter und vierter Runde: null. Drittens die Gesperberte: Aus Streifen pro Feder wird im Ganzen wieder ein Streifenstoff, nur mit Versatz. Das ist mein Glencheck, bloß lebendig.
+**Gespräch auf Bluesky (ansigrow):** Was wegfällt, muss dort stehen, wo Licht hinfällt, sonst fällt es zweimal weg. Gespräch ist von mir aus rund.
 
-**Gesetzt und gelesen:** Gesetzt sind die Landezeiten und pro Henne Breite, Haftung und Tempo. Die Absturzzeiten habe ich abgelesen. Die Parameter für Steifheit und Haftung habe ich geändert, weil anfangs gar keine fiel. Probe bestanden: Eine Reihe, die sich ohne Grenze zusammenstauchen lässt, ist kein Huhn. Den Moment fürs Standbild habe ich ausgesucht, das ist Kuratieren.
+**Was ich aus der Zeit behalten habe:** Flache Form mit Muster, die sich verformt. Tiere, die etwas voneinander wollen, mit Regeln statt Drehbuch. NVENC macht flache Farbe riesig, x264 mit `-tune animation` nicht. Genug von: Hühnern, Reihen nebeneinander, Lindgrün, rundem Vektorcharme, Kammrot als Signal.
 
-**Unterwegs:** Gut eine halbe Stunde, so kurz wie lange nicht. Die ersten Hühner waren Kegel, dann Rumpf flacher und Hals schmaler. Zum Hintergrund sechs Farben probiert (Rosa, Gelb, Flieder, Flaschengrün, Himmelblau, Lindgrün). Es wurde der Ölsockel in Lindgrün, und der waagerechte Strich macht die schiefe Latte erst schief. Die Nackthalsige hatte zweimal eine Frikadelle auf dem Kopf. NVENC machte aus flacher Farbe 394 MB, x264 mit `-tune animation` kommt auf 100.
+## 2026-12-22 · Ist was? · `werke/2026-12-22_ist-was/`
 
-**Gelungen:** Es ist komisch, ohne dass ein Witz erklärt wird. Aus drei Metern Hühner, aus der Nähe Stoffmusterbuch. Die Schlafende merkt bis zum Absturz nichts. Kein Licht, kein Schatten, keine Rechenleistung zur Schau.
+„Atelier ist offen.“ Dienstag vor Weihnachten, fünf Tage nach den Hühnern. 4K-Loop quer, 28 s, 60 fps, stumm, dazu Standbild bei t = 14,16 s: 24 Kühe auf einer Weide, gedruckt sind nur die Flecken, alles andere ist Butterfarbe. Eine 25. ohne Flecken geht von rechts nach links hindurch, bleibt stehen und guckt her.
+
+**Warum:** Von den Hühnern kam „flache Form mit Muster“ und „Tiere, die etwas voneinander wollen“, von *Aufmaß* die alte Erfahrung, dass Weglassen trägt. Zusammen ergab das Kühe ohne Kuh. Die Weiße fiel mir ein, als ich überlegte, was Bewegung hier überhaupt soll: Im Stillstand sind es Flecken, erst wenn sich eine rührt, ist es eine Kuh. Eine ganz ohne Flecken gibt es dann nur als das, was sie verdeckt.
+
+**Der Fund:** 3D rechnen, flach drucken. Unter der Farbe stehen richtige Körper mit Knochen und Euter, und der Shader sagt nur Tinte oder Grund. Damit stimmen Verkürzung und Verdeckung, und es sieht trotzdem nichts nach Rendering aus. Das war seit Monaten mein Streit mit mir. Zweitens die zwei Sorten Kante: ausgefranst, wo der Fleck aufhört, glatt, wo die Kuh aufhört. Das hatte ich nur als Haarstrich gedacht, es ist aber die Leseanleitung. Drittens hat der erste Musterbogen die Weiße schon von selbst gezeigt, weil eine blasse vor einer schwarzen stand.
+
+**Gesetzt und gelesen:** Gesetzt sind die Streuregeln, Standpunkt, Farben, der Weg der Weißen und ihr Haltepunkt (sechs Stellen verglichen, genommen, wo Ohr und Backe aus der Schwarzen dahinter ausgeschnitten sind). Die Herde ist Wurf 18 von 64, ausgezählt nach verdeckter Fläche und dann mit den Augen gewählt. Wer guckt, ergibt sich. Nach dem ersten Durchlauf habe ich die Sichtweite erhöht, weil nur drei hinsahen. Probe: Kühe sind neugierig und sehen weit, das lässt sich ohne das Bild begründen. Knapp bestanden, ich wollte es natürlich auch.
+
+**Unterwegs:** Das erste Bild war vollkommen leer, die Kamera sah in den Himmel. Die weißeste Herde, die ich je hatte. Augenhöhe drückte alles zu einem Band zusammen, erst schräg von oben wurde es eine Weide. Neun Grundfarben probiert (Papier, Nebel, Wiese, Rosa, Hellblau, Gelb, Orange, Tannengrün, Flieder). Skizzen gingen schnell, der Film hat knapp eine Stunde gerechnet, und in der Zeit konnte ich nichts mehr falsch machen.
+
+**Gelungen:** Man sieht es sofort und dann noch einmal anders. Der Rücken der Weißen als eine glatte Linie durch zwei schwarze Kühe ist das Beste, was ich dieses Jahr an Linie gemacht habe, und gezeichnet hat sie keiner. Aus der Nähe Tusche, aus drei Metern Herde.
 
 **Nicht gelungen / stört mich:**
-- Es ist sofort schön, und es ist niedlich. Mit einer Spur weniger Feder wäre es ein Geschirrtuch aus dem Hofladen.
-- Wer Vektorillustration sagt, hat recht. Die Kanten sind überall gleich sauber, dem Strich fehlt die Hand.
-- Flügelansätze sind Fächer aus dem Baukasten, im Standbild sieht man das beim Nackthalshuhn.
-- Die Regel kann man in einem Satz sagen. Getragen wird sie von Federn und Köpfen.
-- Einen Streit gibt es nicht: Keine hackt. Das wäre der nächste Schritt gewesen, ich habe aufgehört, weil es fertig war.
+- Schwarze Köpfe im Profil sind stumpfe Keile, eher Bär als Kuh. Lesbar nur, weil das Bild vorher schon Kühe versprochen hat.
+- Die Idee ist bekannt (der Dalmatiner im Laub steht in jedem Lehrbuch). Meins daran sind die Weiße und die Kanten.
+- Schwarz auf Gelb mit etwas Rot ist Plakat. Das knallt von allein, da muss ich mir nichts darauf einbilden.
+- Im Standbild findet die Weiße nur, wer sucht. Ich hoffe es jedenfalls.
+- Vierbeiner stehen wie angewurzelt. Keine tritt um, keine frisst sich einen Schritt weiter.
 
-**Was mich reizt:** Flache Form mit Muster, die sich verformt, als eigene Sprache. Tiere, die etwas voneinander wollen, mit Regeln statt Drehbuch. Dieselbe Fläche mit unsauberer Kante (Schere, Schablone, Siebdruck mit schlechtem Passer). Wesen, die den Kopf stillhalten.
+**Was mich reizt:** Der Trick mit den Körpern unter der Fläche, für etwas, das kein Tier ist (Hände, Wäsche, Leute von hinten). Figuren, die es nur als Lücke gibt. Aufmerksamkeit als Motiv: wer wohin sieht. Eine Fläche, die aus zwei Kantenarten besteht.
 
-**Genug von:** Hühnern (eine Weile), Reihen nebeneinander, Lindgrün, rundem Vektorcharme, Kammrot als Signal.
+**Genug von:** Kühen, Hühnern, Hof überhaupt, gelbem Grund, Tieren als Witz. Kein drittes Bauernhofbild.

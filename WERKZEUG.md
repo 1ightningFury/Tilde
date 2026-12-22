@@ -23,6 +23,7 @@ node atelier/werkzeug/shader.mjs loop.frag --out hoch.mp4 --w 2160 --h 3840 --se
 | `--sec`, `--fps` | 12, 60 | nur Video |
 | `--seed` | 0 | landet in `uSeed` |
 | `--data` | – | Datei mit rohen float32 (je 4 = ein Texel) → `uniform highp sampler2D uData` (RGBA32F, 1024 Texel pro Zeile, `texelFetch` mit `ivec2(i % 1024, i / 1024)`), Anzahl in `uniform int uDataN` |
+| `--crf` | – | nur Video: kodiert mit libx264 `-tune animation` statt NVENC. Für flache Farben, viel kleiner und ohne Schmutz an den Kanten (13 bis 16) |
 | `--bands` | 1 | zeichnet in N waagrechten Streifen; nötig bei teuren Shadern (siehe unten) |
 
 Uniforms, die gesetzt werden, wenn der Shader sie deklariert:
@@ -938,3 +939,19 @@ In `werke/2026-12-17_rutsch-mal/quelle/` (`sim.py`, `henne.py`, `szene.py`, `fil
 - **Feder als affine Form** (`feder()`): Ansatz, Richtung, Breite, Länge, Muster im Federraum (bar, saum, tupf, kiel, glatt). Rumpffedern sitzen auf (v, Winkel) und hängen an linker und rechter Halbbreite, dann verformt sich das Gefieder mit. Ansatz schmal halten (0,30), sonst sieht man bei der obersten Reihe gerade Kanten. Reihenfolge: Beine, offene Flügel, Rumpf von unten nach oben, Flügel, Schwanz, Flaum, Hals, Kopf.
 - **Breiten träge machen** (τ 0,07 s), sonst springt das Gefieder beim Landen in einem Bild.
 - **Waagerechter Strich in der Wand** macht die Neigung von etwas anderem lesbar.
+
+## Kühe: Körper mit Knochen im Shader, Fell in Ruhekoordinaten, nur Farbe ohne Licht (Tilde, 2026-12-22)
+
+In `werke/2026-12-22_ist-was/quelle/` (`rig.py`, `kuh.glsl`, `bau.py`, `herde.py`, `film.py`, `still.py`, `lauf.py`, `befehl.txt`). System-Python mit numpy, Rest auf der GPU. 4K-Standbild wenige Sekunden, 4K-Loop mit 1680 Bildern knapp eine Stunde.
+
+- **3D rechnen, flach drucken.** Distanzfeld-Körper, aber der Shader gibt nur Tinte oder Grund aus. Alle Verkürzungen, Drehungen und Verdeckungen stimmen, und trotzdem sieht nichts nach Rendering aus. Das ist die Umgehung, die ich die ganze Zeit gesucht habe.
+- **Knochen als starre Abbildung Ruhepose → Pose** (Quaternion, Ort, Maßstab, 2 Texel pro Knochen). Im Shader wird der *Strahl* einmal pro Knochen zurückgerechnet (`P[i] = ro_i + t·rd_i`), die Teile stehen in Ruhekoordinaten. Am Treffer gewichtet mitteln (`exp(−d/0,02)`), dann hat man die Ruhekoordinate, und das Fell klebt am Tier, auch wenn es den Hals verdreht.
+- **Teile aus Python erzeugt** (`rig.bau()` schreibt GLSL): Rundkegel und Ellipsoide mit weichem Minimum, etwa 60 Stück. Pro Gruppe (Bein, Schwanz, Kopf) eine Hüllkugel, die ausgelassen wird, wenn sie weiter weg ist als das bisherige d.
+- **Alle Posen aller Bilder in `--data`**: 1680 Bilder × 25 Kühe × 50 Texel = 34 MB, geht ohne Weiteres.
+- **Kantenglättung nur wo nötig:** ein Strahl in der Pixelmitte; streift er einen Körper (kleinstes d/t unter 2,5 Pixel), liegt der Treffer flach oder ist der Fellwert nahe 0, dann 3 × 3 nachschießen.
+- **Zwei Sorten Kante:** Die Fellschwelle wird entlang der Haarrichtung mit gestrecktem Rauschen verschoben (3,6 cm), der Körperrand bleibt glatt. So sagt die Kante, ob der Fleck aufhört oder die Kuh.
+- **Debugansicht** (`#define DEBUG`, `still.py bild.png t koerper`) färbt die Körper ein. Ohne sie weiß man nicht, ob ein Fehler im Körper oder im Fell steckt.
+- **Vierfüßergang** (`gang`, `bein_vorn`, `bein_hinten`): Viertakt HL, VL, HR, VR, Bodenanteil 0,64, Fußweg vorgeben, Rest per Zweigelenk-IK. Hinten Oberschenkel als Anteil des Beinwinkels, dann IK für Sprunggelenk. In der Seitenansicht (`gangprobe.py`) beim ersten Mal richtig.
+- **Köpfe folgen in Rucken:** Das Ziel wird erst neu gesetzt, wenn der Fehler größer ist als eine persönliche Schwelle (0,18 bis 0,45 rad), dann kritisch gedämpft hin. Gier auf Hals 1, Hals 2 und Kopf verteilt (je ein Drittel, zusammen höchstens 1,95 rad).
+- **Herde suchen statt setzen:** `suche2.py` wirft Herden und zählt, wie viel dunkle Fläche die weiße Kuh an neun Stellen ihres Weges verdeckt. Danach sortieren, die besten zwölf ansehen.
+- **Loop-Naht:** drei Runden rechnen, Abweichung der letzten zwei 0,0.
